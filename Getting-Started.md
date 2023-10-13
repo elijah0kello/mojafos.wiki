@@ -1,4 +1,5 @@
-# A Deployable Package for Mifos/Fineract, Payment Hub EE, and Mojaloop (Mojafos)
+# A Deployable Package for Mifos/Fineract, Payment Hub EE, and Mojaloop (Mojafos) [WIP]
+
 
 ## Introduction
 
@@ -56,3 +57,4 @@ Port forwarding terminated.
 - Support to allow the user specify the number of fineract instances to deploy
 - Stabilise paymenthub deployment 
 - Add a note in the logs to state that this is not a production grade deployment of the softwares
+- Enabling the user effectively use a remote kubernetes cluster rather than a local one. (This feature is not fully supported)
